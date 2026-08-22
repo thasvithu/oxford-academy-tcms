@@ -1,8 +1,12 @@
 <?php
 // ------------------------------------------------------------
+// Application base URL — used for all links and redirects.
+// This must match the folder name inside /var/www/html/.
+// ------------------------------------------------------------
+define('BASE_URL', '/oxford-academy-tcms');
+
+// ------------------------------------------------------------
 // Database connection configuration
-// Change DB_PASS to your MySQL root password if you have set one.
-// On a fresh Ubuntu install with MariaDB, the password is usually empty.
 // ------------------------------------------------------------
 
 define('DB_HOST', 'localhost');
